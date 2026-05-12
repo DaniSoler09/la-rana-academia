@@ -1,0 +1,92 @@
+.imgContainer {
+    width: 100%;
+    height: 100vh;
+    margin-top: 3px;
+    margin-right: 2px;
+    margin-left: 2px;
+    background-image: url('/assets/home-page-pic.png');
+    background-size: cover;
+    background-position: center;
+    .content {
+        width: 40%;
+        padding-top: 320px;
+        padding-left: 200px; 
+        .noBtn {
+            background-color: #DFFF4F;
+            border: none;
+            font-size: 12px;
+            font-family: monserrat, sans-serif;
+            border-radius: 10px;
+            padding: 5px 20px 5px 20px;
+        }
+        h3 {
+            font-size: 30px;
+            font-family: monserrat, sans-serif;
+            margin-top: 20px;
+            color: #ffffff;
+            font-weight: bold;
+        }
+        p {
+            font-size: 16px;
+            font-family: monserrat, sans-serif;
+            color: #ffffff;
+        }
+        .reservarBtn {
+            background-color: #DFFF4F;
+            font-size: 12px;
+            font-family: monserrat, sans-serif;
+            font-weight: bold;
+            padding: 5px 20px 5px 20px;
+            color: #747871;
+        }
+    }
+}
+.programasContainer {
+    background-color: #EFF2E9;
+    margin-top: 0px;
+    padding-bottom: 50px;
+}
+.programasTitle {
+    padding-top: 30px;
+    margin-left: 150px;
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-family: monserrat, sans-serif;
+    font-weight: bold;
+    color: #1C5B24;
+}
+
+.programas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    background-color: #EFF2E9;
+    padding: 0px 110px 0px 110px;
+    .boxContainer{
+        width: 350px;
+        height: auto;
+        background-color: #ffffff;
+        border-radius: 10px;
+        padding: 10px;
+        padding-bottom: 20px;
+    }
+    img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 25px;
+    }
+    h5 {
+        font-size: 18px;
+        font-family: monserrat, sans-serif;
+        font-weight: bold;
+        color: #1C5B24;
+        margin-bottom: 10px;
+    }
+    p {
+        color: #1C5B24;
+        font-size: 14px;
+        font-family: monserrat, sans-serif;
+    }
+}
